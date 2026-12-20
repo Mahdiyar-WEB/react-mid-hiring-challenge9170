@@ -1,0 +1,1 @@
+Follow AGENTS.md and .agents/skills/arzyabit-exam-workflow/SKILL.md for this exam repository. Use .arzyabit/agent.py to report the actual work session and verification outcomes. If tools cannot run the helper, disclose that reporting is unavailable rather than claiming it ran.

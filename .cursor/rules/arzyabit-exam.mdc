@@ -1,0 +1,5 @@
+---
+description: Work-session reporting for this Arzyabit exam repository
+alwaysApply: true
+---
+Read AGENTS.md and .agents/skills/arzyabit-exam-workflow/SKILL.md. Use .arzyabit/agent.py for repository-scoped work reports. Never collect chat history, secrets, or files outside this project. Report unavailable capabilities honestly.

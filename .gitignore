@@ -1,0 +1,24 @@
+# Exam build outputs and local credentials
+[Bb]in/
+[Oo]bj/
+artifacts/
+*.user
+*.suo
+*.userosscache
+node_modules/
+.vs/
+.idea/
+__pycache__/
+*.pyc
+TestResults/
+coverage/
+.arzyabit-local/
+arzyabit-pairing-*.json
+arzyabit-project-setup-*.zip
+/.arzyabit/arzyabit-agent
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key

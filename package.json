@@ -1,0 +1,25 @@
+{
+  "name": "react-mid-hiring-challenge",
+  "version": "1.0.0",
+  "description": "آزمون استخدامی React (سطح متوسط) - مدیریت درخواست، وضعیت و فرم با تست vitest و Testing Library.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.3.0",
+    "@types/react": "19.2.0",
+    "@types/react-dom": "19.2.0",
+    "jsdom": "27.2.0",
+    "typescript": "5.9.3",
+    "vite": "7.2.2",
+    "vitest": "4.0.8",
+    "@testing-library/dom": "10.4.1"
+  },
+  "type": "module"
+}

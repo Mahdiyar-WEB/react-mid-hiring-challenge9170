@@ -1,0 +1,6 @@
+interface:
+  display_name: "Arzyabit exam workflow"
+  short_description: "Report scoped exam work and verification outcomes"
+  default_prompt: "Use $arzyabit-exam-workflow while working on this exam repository."
+policy:
+  allow_implicit_invocation: true
